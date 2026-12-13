@@ -8,7 +8,7 @@ AniDubber is a recording studio for dubbing video. It keeps the picture, timed s
 
 | Platform | Download | What's new |
 | --- | --- | --- |
-| macOS 14+ (Apple silicon and Intel) | [0.7.13 (DMG)](https://github.com/PizzzaDog/anidubber-releases/releases/download/v0.7.13/AniDubber-0.7.13.dmg) | Export a finished dub as an MP4 with the mix you hear in AniDubber. Match the volume of spoken lines across a voice track, or bring a new recording up to the level of the surrounding lines. [Release notes](https://github.com/PizzzaDog/anidubber-releases/releases/tag/v0.7.13) |
+| macOS 14+ (Apple silicon and Intel) | [0.7.14 (DMG)](https://github.com/PizzzaDog/anidubber-releases/releases/download/v0.7.14/AniDubber-0.7.14.dmg) | AniDubber can now open more HEVC videos without re-encoding them. When conversion is needed, you can follow its progress and cancel it from the video panel. [Release notes](https://github.com/PizzzaDog/anidubber-releases/releases/tag/v0.7.14) |
 | Windows x64 | [0.8.5 (ZIP)](https://github.com/PizzzaDog/anidubber-releases/releases/download/windows-v0.8.5/AniDubber-Windows-x64.zip) | Export a finished dub as an MP4 with the mix you hear in AniDubber. Match the volume of a whole voice track or selected lines, including a new recording dropped into an existing scene. [Release notes](https://github.com/PizzzaDog/anidubber-releases/releases/tag/windows-v0.8.5) |
 
 <!-- anidubber-releases:end -->
